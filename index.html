@@ -3929,5 +3929,144 @@ body.msmi-login-active {
   body.msmi-login-active { background-attachment:scroll !important; }
 }
 </style>
+
+<style id="msmi-professional-v22">
+/* MSMI Skill Lab V22 — unified professional workspace */
+:root{
+ --msmi-red:#c8102e;--msmi-red-deep:#8f0921;--msmi-ink:#17212f;
+ --msmi-muted:#667085;--msmi-border:#e7eaf0;--msmi-panel:#fff;
+ --msmi-canvas:#f4f6fa;--msmi-soft:#fff1f3;--msmi-radius:18px;
+ --msmi-shadow:0 12px 34px rgba(16,24,40,.07);
+}
+body:not(.msmi-login-active){background:var(--msmi-canvas)!important;color:var(--msmi-ink)!important}
+#dashboardView.dashboard{width:min(1600px,calc(100% - 36px))!important;margin:18px auto 30px!important}
+.msmi-workspace-toolbar{top:10px!important;border:1px solid rgba(16,24,40,.08)!important;
+ background:rgba(255,255,255,.94)!important;border-radius:16px!important;padding:10px 14px!important;
+ box-shadow:0 8px 28px rgba(16,24,40,.06)!important;backdrop-filter:blur(18px)}
+.msmi-toolbar-left strong{font-size:15px!important;color:#182230!important;letter-spacing:-.2px}
+.msmi-toolbar-left small{font-size:10px!important;letter-spacing:.35px}
+.msmi-icon-btn{border-color:#e6e9ef!important;border-radius:11px!important;background:#fff!important}
+.dashboard-shell{grid-template-columns:248px minmax(0,1fr)!important;gap:16px!important;align-items:start!important}
+.feature-sidebar{position:sticky!important;top:82px!important;max-height:calc(100vh - 96px)!important;
+ padding:14px!important;border:1px solid #e8ebf1!important;border-radius:18px!important;
+ background:#fff!important;box-shadow:var(--msmi-shadow)!important;backdrop-filter:none!important}
+.sidebar-brand{padding:8px 10px 15px!important;margin-bottom:12px!important;border-bottom:1px solid #edf0f4!important;
+ color:#a80e27!important;font-size:14px!important;letter-spacing:1.1px!important}
+.sidebar-brand small{color:#98a2b3!important;font-size:9px!important;letter-spacing:1.6px!important}
+#featureSidebarNav{display:grid!important;gap:5px!important}
+#featureSidebarNav .sidebar-link{min-height:43px!important;padding:9px 11px!important;border-radius:11px!important;
+ color:#475467!important;font-size:12px!important;font-weight:650!important;transition:background .18s,color .18s,transform .18s!important}
+#featureSidebarNav .sidebar-link:hover{background:#f8eaed!important;color:#a80e27!important;transform:translateX(2px)}
+#featureSidebarNav .sidebar-link.active{background:linear-gradient(100deg,#c8102e,#9f0d24)!important;color:#fff!important;
+ box-shadow:0 7px 16px rgba(200,16,46,.17)!important}
+#featureSidebarNav .sidebar-link .nav-icon{color:inherit!important;flex:0 0 23px!important}
+#featureSidebarNav .sidebar-link .nav-icon svg{width:17px!important;height:17px!important}
+.sidebar-divider{background:#edf0f4!important;margin:10px 4px!important}
+.dash-card{min-width:0!important;padding:clamp(18px,2vw,28px)!important;min-height:calc(100vh - 92px)!important;
+ border:1px solid #e8ebf1!important;border-radius:20px!important;background:#fff!important;
+ box-shadow:var(--msmi-shadow)!important}
+.dash-card:before,.dash-card:after,.v2-panel:before,.v2-panel:after{animation:none!important;filter:none!important}
+.portal-page-active{animation:msmiPageIn .18s ease both!important}
+.portal-page-active>.section-title:first-child{margin-bottom:20px!important}
+.portal-page h2,.dash-card h2{color:#182230!important;font-size:clamp(21px,2vw,27px)!important;letter-spacing:-.7px!important}
+.portal-page h3{color:#273445!important}
+.sub{color:#7a8494!important;font-size:13px!important;line-height:1.65!important}
+.v2-panel,.messages-box,.public-note-box,.notepad-box,.announcement-card,.password-card,.profile-box{
+ border:1px solid #e8ebf1!important;border-radius:17px!important;background:#fff!important;
+ box-shadow:0 5px 18px rgba(16,24,40,.035)!important;padding:clamp(16px,2vw,24px)!important}
+.v2-panel:before,.messages-box:before,.public-note-box:before,.notepad-box:before,.announcement-card:before,.password-card:before,.profile-box:before{display:none!important}
+.section-title{align-items:flex-start!important}
+.pill{background:#fff0f2!important;color:#a80e27!important;border:1px solid #f5d3d9!important;letter-spacing:.45px!important}
+.primary{background:linear-gradient(110deg,#c8102e,#9f0d24)!important;border-radius:10px!important;
+ box-shadow:0 6px 14px rgba(200,16,46,.15)!important}
+.tool-btn,.secondary{border:1px solid #e2e6ed!important;border-radius:10px!important;background:#fff!important;
+ color:#344054!important;box-shadow:none!important;transition:.18s!important}
+.tool-btn:hover,.secondary:hover{border-color:#d99aa5!important;background:#fff7f8!important;color:#a80e27!important}
+input,select,textarea,.rich-editor{border-color:#dfe3ea!important;border-radius:10px!important}
+input:focus,select:focus,textarea:focus,.rich-editor:focus{border-color:#c8102e!important;box-shadow:0 0 0 3px rgba(200,16,46,.09)!important}
+.v2-list{gap:10px!important}
+.v2-item,.overview-card,.member-list-panel,.member-detail-panel{border:1px solid #e8ebf1!important;border-radius:13px!important;
+ background:#fff!important;box-shadow:0 3px 12px rgba(16,24,40,.025)!important}
+.v2-item:hover{border-color:#e6b8c1!important}
+.msmi-code-editor{border:1px solid #dfe3ea!important;border-radius:12px!important}
+.msmi-code-toolbar,.msmi-code-grid{gap:14px!important}
+.msmi-code-output{border-radius:12px!important;background:#111827!important;color:#e5e7eb!important}
+.msmi-challenge-detail,.msmi-challenge-layout>aside{border-color:#e8ebf1!important;border-radius:14px!important}
+.msmi-leaderboard-summary>div{border:1px solid #e8ebf1!important;border-radius:14px!important;background:#fff!important}
+.msmi-leaderboard-summary strong{color:#c8102e!important}
+#memberDetailPanel,#memberChatPanel{display:none!important}
+#memberDirectory .member-workspace{display:block!important}
+#memberDirectory .member-list-panel{min-height:0!important;height:auto!important;max-width:none!important}
+#memberDirectory #memberContactList{max-height:65vh!important;min-height:220px!important}
+#memberDirectory .member-contact{border:1px solid transparent!important;padding:12px!important}
+#memberDirectory .member-contact:hover{border-color:#f0c5cd!important;background:#fff7f8!important}
+#adminPanel .admin-panel,#adminPanel .v2-panel{box-shadow:none!important}
+body.msmi-sidebar-collapsed .dashboard-shell{grid-template-columns:76px minmax(0,1fr)!important}
+body.msmi-sidebar-collapsed .feature-sidebar{padding:12px 8px!important}
+body.msmi-sidebar-collapsed .sidebar-brand{font-size:0!important;text-align:center!important}
+body.msmi-sidebar-collapsed .sidebar-brand:before{content:"MS";font-size:15px!important}
+body.msmi-sidebar-collapsed .sidebar-brand small{display:none!important}
+body.msmi-sidebar-collapsed #featureSidebarNav .sidebar-link{justify-content:center!important;font-size:0!important;padding:10px 4px!important}
+body.msmi-sidebar-collapsed #featureSidebarNav .sidebar-link .nav-icon{font-size:16px!important;flex-basis:24px!important}
+body.msmi-sidebar-collapsed #featureSidebarNav .sidebar-divider{display:none!important}
+@media(max-width:900px){
+ #dashboardView.dashboard{width:calc(100% - 20px)!important;margin:10px auto!important}
+ .dashboard-shell{grid-template-columns:1fr!important;gap:10px!important}
+ .feature-sidebar{position:relative!important;top:auto!important;max-height:none!important;padding:9px!important}
+ #featureSidebarNav{display:flex!important;overflow-x:auto!important;gap:5px!important;padding:2px!important}
+ #featureSidebarNav .sidebar-link{flex:0 0 auto!important;white-space:nowrap!important;width:auto!important}
+ .sidebar-brand{padding:5px 8px 9px!important}
+ .dash-card{min-height:0!important;padding:16px!important}
+ body.msmi-sidebar-collapsed .dashboard-shell{grid-template-columns:1fr!important}
+ body.msmi-sidebar-collapsed .sidebar-brand{font-size:13px!important;text-align:left!important}
+ body.msmi-sidebar-collapsed .sidebar-brand:before{content:none!important}
+ body.msmi-sidebar-collapsed .sidebar-brand small{display:block!important}
+ body.msmi-sidebar-collapsed #featureSidebarNav .sidebar-link{font-size:12px!important;justify-content:flex-start!important;padding:9px 11px!important}
+}
+@media(max-width:600px){
+ #dashboardView.dashboard{width:calc(100% - 12px)!important;margin:6px auto!important}
+ .msmi-workspace-toolbar{position:relative!important;top:auto!important;flex-wrap:wrap!important}
+ .msmi-toolbar-right{gap:6px!important}
+ .msmi-theme-select-wrap{max-width:145px!important}
+ .dash-card{padding:12px!important;border-radius:15px!important}
+ .v2-panel{padding:14px!important}
+}
+@media(prefers-reduced-motion:reduce){.portal-page-active{animation:none!important}*{scroll-behavior:auto!important}}
+</style>
+<script id="msmi-professional-v22-behaviour">
+(()=>{
+ const allowed = new Set(['#overviewPage','#msmiCodeStudio','#msmiChallenges','#msmiExamsPage','#msmiLeaderboard','#memberDirectory','#adminPanel','./MSMI_AI.html']);
+ const labels = {'#overviewPage':'Overview','#msmiCodeStudio':'Code Studio','#msmiChallenges':'Solve Problems','#msmiExamsPage':'Scheduled Tests','#msmiLeaderboard':'Leaderboard','#memberDirectory':'Members'};
+ function apply(){
+   const nav=document.getElementById('featureSidebarNav');
+   if(nav){
+     [...nav.children].forEach(el=>{
+       if(el.matches('a.sidebar-link')){
+         const href=el.getAttribute('href')||'';
+         if(!allowed.has(href)) el.style.setProperty('display','none','important');
+         else if(labels[href]) el.lastChild && (el.lastChild.textContent=' '+labels[href]);
+       } else if(el.classList.contains('sidebar-divider')) el.style.display='none';
+       else if(el.id==='msmiDisplayModeBtn') el.style.display='none';
+     });
+     const member=nav.querySelector('a[href="#memberDirectory"]');
+     if(member) member.setAttribute('aria-label','Members');
+   }
+   const topbar=document.querySelector('.msmi-global-nav');
+   if(topbar) topbar.style.display='none';
+   const toolbarTitle=document.querySelector('.msmi-toolbar-left strong');
+   if(toolbarTitle) toolbarTitle.textContent='MSMI Skill Lab';
+   const toolbarSub=document.querySelector('.msmi-toolbar-left small');
+   if(toolbarSub) toolbarSub.textContent='Code · Practice · Assess · Achieve';
+   const members=document.getElementById('memberDirectory');
+   if(members){
+     const desc=members.querySelector('.section-title .sub');
+     if(desc) desc.textContent='Browse the MSMI learning community and find fellow programmers.';
+   }
+ }
+ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',apply,{once:true}); else apply();
+ new MutationObserver(()=>apply()).observe(document.documentElement,{subtree:true,childList:true});
+})();
+</script>
+
 </body>
 </html>
